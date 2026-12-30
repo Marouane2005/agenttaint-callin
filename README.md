@@ -1,5 +1,7 @@
 # AgentTaint VoiceGuard for Callin.io (Safe Actions Track)
 
+The full AgentTaint kernel behind this entry is available in [AgentTaint v2](https://github.com/Marouane2005/AgentTaint/tree/v2).
+
 Deterministic Safe Actions voice firewall for **Callin.io** AI phone agents, built for the **Callin.io Hackathon (8–10 Jan 2027) — Track 3: Safe Actions**.
 
 Powered by **[AgentTaint](https://github.com/Marouane2005/AgentTaint)** (`pip install agenttaint`, **2,000+ PyPI downloads**).
