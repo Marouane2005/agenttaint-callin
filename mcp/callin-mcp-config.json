@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "callin": {
+      "transport": "streamable-http",
+      "url": "https://claude-mcp.callin.io/mcp",
+      "auth": "oauth2",
+      "agenttaint_policy": {
+        "untrusted_sources": ["caller_utterance", "conversation_transcript"],
+        "require_verified_caller_for": ["book_appointment", "issue_refund", "cancel_order"],
+        "always_allow": ["lookup_catalog", "transfer_to_human"]
+      }
+    }
+  }
+}
